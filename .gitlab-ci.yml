@@ -1,0 +1,13 @@
+default:
+  image: eclipse-temurin:17-jdk
+
+stages:
+  - build_app
+
+build_job:
+  stage: build_app
+  script:
+    - ./gradlew clean build -x test
+  artifacts:
+    paths:
+      - build/libs/*.jar

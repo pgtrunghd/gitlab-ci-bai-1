@@ -21,4 +21,10 @@ docker run --rm --mount "type=bind,src=$PWD,dst=/workspace" -w /workspace eclips
 
 Kết quả trên Docker local là `BUILD SUCCESSFUL in 43s`. Gradle tạo JAR trong `build/libs/`.
 
+## Kết quả trên GitLab Runner
+
+[Pipeline #3223801356](https://gitlab.com/pgtrung1997/gitlab-ci-bai-1/-/pipelines/3223801356) chạy trên nhánh `main` tại commit `089d9904`. [Job `build_job`](https://gitlab.com/pgtrung1997/gitlab-ci-bai-1/-/jobs/19153877848) báo **Passed** sau khoảng 1 phút trên runner Linux AMD64 do GitLab quản lý.
+
+![Pipeline GitLab #3223801356 và job build_job ở trạng thái Passed](BAI-1-GitLab-Pipeline-Passed.png)
+
 [Mã nguồn User Service dùng để kiểm tra](https://github.com/pgtrunghd/quickbite-user-service) · [Cú pháp GitLab CI/CD](https://docs.gitlab.com/ci/yaml/) · [Gradle Wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html)
